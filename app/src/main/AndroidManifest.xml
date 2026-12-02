@@ -4,6 +4,7 @@
     <application
         android:allowBackup="true"
         android:label="HSMS"
+        android:icon="@mipmap/ic_launcher"
         android:supportsRtl="true"
         android:theme="@style/Theme.AppCompat.Light.NoActionBar"
         android:usesCleartextTraffic="true">
